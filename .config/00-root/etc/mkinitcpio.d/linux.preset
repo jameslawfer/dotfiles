@@ -4,7 +4,8 @@
 #ALL_config="/etc/mkinitcpio.conf"
 ALL_kver="/boot/vmlinuz-linux"
 
-PRESETS=('default' 'fallback')
+PRESETS=('default')
+# N.b. removed the 'fallback' preset to save space on /boot on 2026-12-23: Use a live USB (maybe ZenthaUSB) to recover if necessary
 
 #default_config="/etc/mkinitcpio.conf"
 default_image="/boot/initramfs-linux.img"
