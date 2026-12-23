@@ -69,6 +69,7 @@ i3status
 iio-sensor-proxy
 inetutils
 intel-ucode
+inter-font
 iperf3
 ipmitool
 iptraf-ng
@@ -113,6 +114,8 @@ lightly-kf6-git
 linux
 linux-firmware
 linux-headers
+linux-lts
+linux-lts-headers
 logiops
 logseq-desktop
 lsd
@@ -129,10 +132,10 @@ metasploit
 milou
 minecraft-launcher
 minicom
+minio-client
 moreutils
 mpv
 mtr
-multimc-bin
 nano
 ncdu
 ncftp
@@ -149,6 +152,7 @@ noto-fonts-cjk
 noto-fonts-emoji
 nss-mdns
 okular
+openldap
 openrazer-daemon
 openssh
 otf-montserrat
@@ -184,11 +188,11 @@ playerctl
 plex-desktop
 polkit-kde-agent
 polychromatic
-polymc
 postgresql
 powerdevil
 powertop
 prettier
+prismlauncher
 pwgen
 python-black
 python-kasa
@@ -232,7 +236,6 @@ tcpdump
 tdrop-git
 tealdeer
 teams-for-linux
-teamviewer
 texinfo
 thermald
 ticker
@@ -264,8 +267,8 @@ vlc-plugins-extra
 vnstat
 vsftpd
 waterfox-bin
+weasis-bin
 wget
-whatsapp-nativefier
 which
 whois
 wireguard-tools
@@ -335,5 +338,6 @@ yay
 yaycache
 yazi
 yt-dlp-ejs
+zapfast-bin
 zoxide
 zsh
